@@ -1,0 +1,14 @@
+https://aqpgujhctv.feishu.cn/wiki/CJ1twl9ppia4qwkdpBKcnVPNn4b
+
+一共四个字段，标题，链接，时间和浏览数，最后一个浏览数没有的就默认为空
+
+从现在开始，我给你链接 你自己写python脚本 python脚本使用requests请求 帮我提取出五个字段 title	title_zh	time	link	views 
+title_zh：如果title是英文 帮我使用google_translator翻译成中文 中文 就伟空
+time： 标准化成2025-11-27 17:54:00 这样的格式
+link： 用绝对链接
+views： 没有就留空
+
+你只能在test文件夹里工作
+你要自己采集html查看格式 查看完后记得删除其他数据 只保留python脚本
+
+成功后 汇总到excel excel里可能有原来爬的 只能添加原来不存在的数据
